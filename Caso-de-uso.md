@@ -1,1 +1,0 @@
-![](https://media.discordapp.net/attachments/437303707131052033/628419644662743051/Diagrama_De_Caso_E_Uso.PNG)
