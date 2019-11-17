@@ -1,0 +1,1 @@
+[DIagrama de Sequencia Higiene.pdf](https://github.com/victormdsp/Projeto-De-Software/blob/master/Diagrama%20de%20Sequencia%20Higiene.pdf)
